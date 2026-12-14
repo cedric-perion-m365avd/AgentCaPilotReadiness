@@ -1,0 +1,25 @@
+# Exports locaux pouvant contenir des donnees du locataire
+*.csv
+*.html
+*.htm
+*.json
+*.log
+*.txt
+
+# Resultats de tests et de couverture
+TestResults/
+coverage.xml
+testResults.xml
+
+# Sorties de compilation ou d'empaquetage
+out/
+output/
+*.nupkg
+
+# Editeurs et systeme
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
